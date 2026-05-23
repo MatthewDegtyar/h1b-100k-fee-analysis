@@ -1,0 +1,32 @@
+% --- arxiv-style preamble ---
+% Body+math font: set via pandoc's mainfont/mathfont CLI variables (fontspec
+% under XeTeX). amssymb here is a no-op redundant load -- pandoc already
+% loaded it -- but harmless and documents intent.
+\usepackage{amssymb}
+\usepackage{nicefrac}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{longtable}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=NavyBlue,
+    urlcolor=NavyBlue,
+    citecolor=NavyBlue,
+}
+\setlength{\parskip}{0.4em}
+\setlength{\parindent}{0pt}
+\renewcommand{\arraystretch}{1.05}
+% Headings: plain bold for all levels (no italic, no sans-serif, no oversize).
+% Section/subsection get a small size bump so the hierarchy is legible;
+% subsubsection sits at body size. \bfseries on Times pulls the `ptmb` bold
+% variant which renders noticeably heavier than body Roman.
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries}{}{0pt}{}
+\titleformat{\subsection}{\normalfont\normalsize\bfseries}{}{0pt}{}
+\titleformat{\subsubsection}{\normalfont\normalsize\bfseries}{}{0pt}{}
+\titlespacing*{\section}{0pt}{1.4em}{0.4em}
+\titlespacing*{\subsection}{0pt}{1em}{0.25em}
+\titlespacing*{\subsubsection}{0pt}{0.8em}{0.2em}

@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.env.*
+datasets/raw/
+datasets/processed/
+*.parquet

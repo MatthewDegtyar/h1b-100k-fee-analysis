@@ -1,0 +1,67 @@
+soc_label,wage_level,post,pre,pct_change
+Architecture & Engineering,Level I,995,754,31.962864721485413
+Architecture & Engineering,Level II,2167,1639,32.21476510067114
+Architecture & Engineering,Level III,1737,1427,21.723896285914506
+Architecture & Engineering,Level IV,1627,1061,53.34590009425071
+"Arts, Design, Media",Level I,99,89,11.235955056179774
+"Arts, Design, Media",Level II,160,128,25.0
+"Arts, Design, Media",Level III,97,100,-3.0
+"Arts, Design, Media",Level IV,105,102,2.941176470588235
+Business & Financial,Level I,720,586,22.866894197952217
+Business & Financial,Level II,1702,1321,28.841786525359574
+Business & Financial,Level III,1063,755,40.794701986754966
+Business & Financial,Level IV,1304,938,39.01918976545842
+Computer & Mathematical,Level I,3940,3216,22.512437810945272
+Computer & Mathematical,Level II,20473,17268,18.560342830669445
+Computer & Mathematical,Level III,11599,10448,11.01646248085758
+Computer & Mathematical,Level IV,10006,8730,14.61626575028637
+Education,Level I,1262,962,31.185031185031185
+Education,Level II,455,360,26.38888888888889
+Education,Level III,143,107,33.64485981308411
+Education,Level IV,73,43,69.76744186046511
+Healthcare Practitioner,Level I,888,480,85.0
+Healthcare Practitioner,Level II,760,677,12.259970457902511
+Healthcare Practitioner,Level III,365,268,36.19402985074627
+Healthcare Practitioner,Level IV,257,165,55.757575757575765
+Legal,Level I,89,69,28.985507246376812
+Legal,Level II,112,62,80.64516129032258
+Legal,Level III,44,54,-18.51851851851852
+Legal,Level IV,39,24,62.5
+"Life, Physical, Social Sci",Level I,1819,1392,30.67528735632184
+"Life, Physical, Social Sci",Level II,988,799,23.654568210262827
+"Life, Physical, Social Sci",Level III,546,352,55.11363636363637
+"Life, Physical, Social Sci",Level IV,308,234,31.62393162393162
+Management,Level I,549,537,2.2346368715083798
+Management,Level II,1301,1285,1.245136186770428
+Management,Level III,863,824,4.733009708737864
+Management,Level IV,914,669,36.62182361733931
+SOC 12 (Other),Level II,0,1,-100.0
+SOC 21 (Other),Level I,156,184,-15.217391304347828
+SOC 21 (Other),Level II,96,97,-1.0309278350515463
+SOC 21 (Other),Level III,32,42,-23.809523809523807
+SOC 21 (Other),Level IV,26,20,30.0
+SOC 31 (Other),Level I,1,4,-75.0
+SOC 31 (Other),Level II,1,0,
+SOC 31 (Other),Level III,1,0,
+SOC 31 (Other),Level IV,0,3,-100.0
+SOC 33 (Other),Level IV,2,0,
+SOC 35 (Other),Level II,2,0,
+SOC 35 (Other),Level III,0,1,-100.0
+SOC 35 (Other),Level IV,0,2,-100.0
+SOC 39 (Other),Level II,1,1,0.0
+SOC 39 (Other),Level III,0,3,-100.0
+SOC 39 (Other),Level IV,0,3,-100.0
+SOC 40 (Other),Level IV,1,0,
+SOC 41 (Other),Level I,22,34,-35.294117647058826
+SOC 41 (Other),Level II,90,73,23.28767123287671
+SOC 41 (Other),Level III,120,81,48.148148148148145
+SOC 41 (Other),Level IV,116,108,7.4074074074074066
+SOC 43 (Other),Level I,4,6,-33.33333333333333
+SOC 43 (Other),Level II,6,4,50.0
+SOC 43 (Other),Level III,4,3,33.33333333333333
+SOC 43 (Other),Level IV,2,1,100.0
+SOC 47 (Other),Level II,0,1,-100.0
+SOC 49 (Other),Level II,1,1,0.0
+SOC 49 (Other),Level IV,1,0,
+SOC 53 (Other),Level II,1,1,0.0
+SOC 53 (Other),Level III,0,2,-100.0
